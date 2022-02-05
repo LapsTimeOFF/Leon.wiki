@@ -9,10 +9,10 @@
 
 </aside>
 
-> - Logiciel
->     
->     npm ≥ 6.14.8
->     
->     node ≥ 14.13.1
->     
->     Python ≥ 3
+ - Logiciel
+ 
+  npm ≥ 6.14.8
+  
+  node ≥ 14.13.1
+  
+  Python ≥ 3
